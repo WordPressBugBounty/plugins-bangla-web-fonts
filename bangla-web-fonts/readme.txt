@@ -3,7 +3,7 @@ Contributors: imran2w
 Developer link: https://imran.link
 Tags: Bangla, Bengali, Bangla Font, Bangla Web Font, SolaimanLipi
 Requires at least: 3.0
-Tested up to: 7.0
+Tested up to: 7.1
 Stable tag: 1.4.1
 Requires PHP: 5.6
 License: GPLv2 or later
@@ -32,6 +32,7 @@ Embeds Bangla web fonts in your site for a beautiful view of Bangla text. This p
 
 = 1.4 =
 * Ongoing improvements.
+* Compatible with WP 7.1. 
 
 = 1.0 - 1.3 =
 * Initial release.
